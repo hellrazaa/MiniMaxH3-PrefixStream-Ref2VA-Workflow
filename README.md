@@ -43,4 +43,11 @@ The shared JSON has been cleared of personal reference media, RefMod selections,
 
 ## Credits
 
-PrefixStream and its custom nodes were created by **[knoic](https://github.com/knoic/ComfyUI-MiniMaxH3-PrefixStream)**. This repository shares a user-configured workflow built with those nodes. The PrefixStream code belongs to its original creator and is not redistributed here.
+**Credit:** PrefixStream was created by [knoic](https://github.com/knoic/ComfyUI-MiniMaxH3-PrefixStream). These features are assembled into this Ref2VA workflow configuration using knoic’s custom nodes.
+
+Special thanks to the following contributors and open-source projects for their inspiration and reference:
+
+- [@FrancescoSaverioZuppichini](https://github.com/FrancescoSaverioZuppichini) — In [Issue #3](https://github.com/knoic/ComfyUI-MiniMaxH3-PrefixStream/issues/3), he accurately pointed out the seams and redundant modules in segmented VAE decoding, and proposed the core optimization idea of **single continuous decoding after multi-window latent splicing.**
+- [ComfyUI-H3-Motion-Context](https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context) (H3 spatiotemporal periodic grid alignment and 5/3 audio-visual ratio)
+- [Herrgotts-H3-Infinite-Continuation-Suite](https://github.com/HerrgottMargott/Herrgotts-H3-Infinite-Continuation-Suite) (Native Masked AV Native Dual-Stream Masking Approach)
+- [sfumato-ai/tela](https://github.com/sfumato-ai/tela) (Reference for Multi-Window Continuous Decoding and BigVGAN Block-Based Halo Audio Decoding)
