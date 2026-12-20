@@ -1,4 +1,4 @@
-# MiniMax H3 PrefixStream Ref2VA v1.3
+# MiniMax H3 PrefixStream Ref2VA v1.3 Hellrazaa Edition
 
 An editable ComfyUI workflow for MiniMax H3 reference-to-video generation and clip continuation. It combines a Ref2VA generation path with PrefixStream clip bins, masked audiovisual continuation, context-aware preview decoding, and lineage export.
 
