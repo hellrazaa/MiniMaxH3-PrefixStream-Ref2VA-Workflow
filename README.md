@@ -4,6 +4,10 @@ An editable ComfyUI workflow for MiniMax H3 reference-to-video generation and cl
 
 This repository contains a workflow configuration, not model weights or custom-node source code.
 
+![PrefixStream clip bin and branching interface](prefixstream.jpg)
+
+
+
 ## Highlights
 
 - Generate a first clip from a reference image and prompt.
